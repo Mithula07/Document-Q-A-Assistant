@@ -42,5 +42,8 @@ python -m src.evaluate           # after you fill tests/test_set.json
 | `app.py` | Streamlit chat UI |
 
 ## Results
-<img width="1600" height="1872" alt="image" src="https://github.com/user-attachments/assets/9b61ebb6-bd4a-4a0a-af17-67bb546c489d" />
+<img width="1569" height="718" alt="image" src="https://github.com/user-attachments/assets/d40b6d64-53c0-41f2-8b67-e6382070cd39" />
+
+<img width="1577" height="696" alt="image" src="https://github.com/user-attachments/assets/32c514fb-14c5-4bbf-aff0-ff06080a6752" />
+
 
