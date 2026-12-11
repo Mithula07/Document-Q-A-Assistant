@@ -1,0 +1,8 @@
+[
+  {
+    "question": "REPLACE: a question whose answer is in one of your documents",
+    "expected_answer": "REPLACE: the correct answer in 1-2 sentences, written by you from the document",
+    "expected_source": "Solar_energy.txt",
+    "keywords": ["keyword1", "keyword2"]
+  }
+]
