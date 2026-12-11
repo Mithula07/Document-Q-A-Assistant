@@ -42,4 +42,5 @@ python -m src.evaluate           # after you fill tests/test_set.json
 | `app.py` | Streamlit chat UI |
 
 ## Results
-_Fill in after running evaluation: hit@k, keyword recall, semantic similarity, and a few failure cases._
+<img width="1600" height="1872" alt="image" src="https://github.com/user-attachments/assets/9b61ebb6-bd4a-4a0a-af17-67bb546c489d" />
+
